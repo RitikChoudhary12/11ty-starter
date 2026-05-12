@@ -4,7 +4,7 @@ import { Faq } from "@kickstartds/ds-agency/faq";
 import { Text } from "@kickstartds/ds-agency/text";
 import { Features } from "@kickstartds/ds-agency/features";
 import { ImageText } from "@kickstartds/ds-agency/image-text";
-import { Image } from "@kickstartds/ds-agency/image";
+import { Image } from "@kickstartds/ds-agency";
 import { PageWrapper } from "./_includes/PageWrapper";
 
 export const data = {
